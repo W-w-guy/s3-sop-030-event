@@ -1,5 +1,3 @@
-# Windows 11 / Python 3.11 —— python tools/verify.py 的真实输出
-
 [PASS] [AC1] V01 sop-lint 0 error rc=0 lint=LINT 0 error / 0 warn
 [PASS] [AC1] V02 发布成功 PUBLISH OK {"version": "1.0.0", "warns": 0}
 [PASS] [AC1] V03 模板零 error（引擎自算） errors=0

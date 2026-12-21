@@ -8,7 +8,7 @@
 python tools/gen.py        # 重新生成全部交付物（幂等，两侧字节一致）
 python -m pytest tests -q  # 用例逐条比对（25 条断言来自 verify，用例另计）
 python tools/verify.py     # 逐条 AC 断言 + 交叉核对（25/25 PASS）
-python tools/mutate.py     # 变异测试：改坏 12 处，每处都必须让测试变红
+python tools/mutate.py     # 变异测试：改坏 13 处，每处都必须让测试变红
 python tools/build_docs.py # 由实跑结果重建本 README 与 ACCEPTANCE
 python tools/make_zip.py   # 打包并生成 SHA256SUMS
 ```
@@ -37,7 +37,7 @@ python tools/make_zip.py   # 打包并生成 SHA256SUMS
 | 项 | 读数 |
 | --- | --- |
 | verify 断言 | 25/25 PASS |
-| 变异测试 | CAUGHT 12 / MISSED 0 / INVALID 0 |
+| 变异测试 | CAUGHT 13 / MISSED 0 / INVALID 0 |
 | PII 扫描 | scanned=35 hits=0 |
 | pytest | 见 `python -m pytest tests -q` 输出 |
 

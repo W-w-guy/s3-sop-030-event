@@ -1,8 +1,8 @@
 step_id,step_name,role,support,tmode,basis,sla,sla_unit,sla_desc,output_count,checklist_count,cond,expected_due
-S01,立项确认,运营专员,运营主管,workday,trigger,1,工作日,触发后 1 个工作日内完成,4,3,,2026-05-08T10:00
+S01,立项确认,运营专员,运营主管,workday,trigger,1,工作日,触发后 1 个工作日内完成,4,3,,2026-05-11T10:00
 S02,嘉宾与议程,运营专员,市场专员,workday,start_before,15,工作日,开始前 15 个工作日完成,2,2,,2026-05-29T14:00
 S03,宣传与报名开启,市场专员,运营专员,workday,start_before,10,工作日,开始前 10 个工作日完成,2,2,,2026-06-05T14:00
 S04,报名进度检查,运营专员,运营主管,workday,start_before,3,工作日,开始前 3 个工作日完成（条件步骤）,2,2,"{'ratio_key': 'enroll_ratio', 'lt': 0.5}",2026-06-16T14:00
 S05,场地与物料,运营专员,市场专员,workday,start_before,2,工作日,开始前 2 个工作日完成,3,3,,2026-06-17T14:00
 S06,现场签到,运营专员,市场专员,start_day,start_day,0,当天,活动当天（开始时间）,2,2,,2026-06-19T09:00
-S07,会后总结与跟进,运营专员,运营主管,workday,end_after,3,工作日,结束后 3 个工作日内完成,3,3,,2026-06-23T17:30
+S07,会后总结与跟进,运营专员,运营主管,workday,end_after,3,工作日,结束后 3 个工作日内完成,3,3,,2026-06-24T17:30

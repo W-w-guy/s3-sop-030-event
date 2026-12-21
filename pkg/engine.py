@@ -2,7 +2,7 @@
 """S3-SOP-030 活动全流程 · 模板引擎。
 
 口径（与 docs/steps.md、docs/steps.csv、spec.json 的 want_due 三处同源）：
-  workday   第 N 个工作日
+  workday   第 N 个工作日（不含起点当日；与平台工作日日历 S3-SOP-006 一致）
   start_before  以活动开始 start_at 为基准**向前**推第 N 个工作日（不含开始日当天）
   start_day 活动开始当天 09:00
   end_after 以活动结束 end_at 为基准向后推第 N 个工作日

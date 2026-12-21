@@ -1,19 +1,18 @@
-# Windows 11 / Python 3.11 —— python tools/mutate.py 的真实输出
-
 [OK] 原件基线全绿（副本内 1 passed）
-[CAUGHT] M1 S03 开始前 10 个工作日改成 12  -> 测试正确地变红了（FAILED tests/test_integration.py::test_ac2_due_times_equal_handwritten_table）
-[CAUGHT] M2 S02 改为以触发时刻为基准  -> 测试正确地变红了（FAILED tests/test_integration.py::test_ac2_due_times_equal_handwritten_table）
+[CAUGHT] M1 S03 开始前 10 个工作日改成 12  -> 测试正确地变红了（FAILED tests/test_integration.py::test_ac2_each_step_due_individually[S03-2026-06-05T14:00）
+[CAUGHT] M2 S02 改为以触发时刻为基准  -> 测试正确地变红了（FAILED tests/test_integration.py::test_ac2_start_relative_steps_move_with_start_at）
 [CAUGHT] M3 报名比例阈值 50% 改成 25%  -> 测试正确地变红了（FAILED tests/test_integration.py::test_ac3_below_fifty_percent_stays_pending）
 [CAUGHT] M4 跳过原因文案改错  -> 测试正确地变红了（FAILED tests/test_integration.py::test_ac3_skip_reason_is_recorded_verbatim）
 [CAUGHT] M5 取消事件改错  -> 测试正确地变红了（FAILED tests/test_integration.py::test_ac2_shipped_json_matches - AssertionEr...）
 [CAUGHT] M6 S07 改为以触发时刻为基准  -> 测试正确地变红了（FAILED tests/test_integration.py::test_ac2_due_times_equal_handwritten_table）
 [CAUGHT] M12 开始前推工作日改成含开始日  -> 测试正确地变红了（FAILED tests/test_integration.py::test_ac2_due_times_equal_handwritten_table）
 [CAUGHT] M7 首步派单人写死常量（不再读事件）  -> 测试正确地变红了（FAILED tests/test_integration.py::test_ac2_owner_comes_from_event_not_constant）
-[CAUGHT] M8 取消时只改实例状态、不改待办  -> 测试正确地变红了（FAILED tests/test_integration.py::test_ac4_cancel_makes_all_pending_cancelled）
-[CAUGHT] M9 lint 恒返回无错（检查器失明）  -> 测试正确地变红了（FAILED tests/test_lint.py::test_ac1_lint_e01_missing_field - AssertionError: []）
+[CAUGHT] M8 取消时只改实例状态、不改待办  -> 测试正确地变红了（FAILED tests/test_integration.py::test_ac4_done_and_skipped_states_survive_cancel）
+[CAUGHT] M9 lint 恒返回无错（检查器失明）  -> 测试正确地变红了（FAILED tests/test_lint.py::test_ac1_lint_e06_unknown_role - AssertionError: a...）
 [CAUGHT] M10 门禁只判 None（空串也算已填）  -> 测试正确地变红了（FAILED tests/test_integration.py::test_ac2_gate_rejects_empty_string - Assert...）
-[CAUGHT] M11 工作日计数把「含当日」改成不含  -> 测试正确地变红了（FAILED tests/test_integration.py::test_ac2_due_times_equal_handwritten_table）
+[CAUGHT] M11 工作日计数把「含当日」改成不含  -> 测试正确地变红了（FAILED tests/test_integration.py::test_ac2_csv_matches_handwritten - Assertio...）
+[CAUGHT] M13 工作日改回含起点当日（退回意见第 2 点的口径被改坏）  -> 测试正确地变红了（FAILED tests/test_integration.py::test_ac2_each_step_due_individually[S07-2026-06-24T17:30）
 
 说明：上面每条 CAUGHT 都是「故意改坏后测试变红」，这是它应该有的样子；
       要看的是 MISSED（改坏了但没被抓到）与 INVALID（改坏没生效，需重选锚点）。
-MUTATION SUMMARY  CAUGHT 12 / MISSED 0 / INVALID 0  （共 12 处）
+MUTATION SUMMARY  CAUGHT 13 / MISSED 0 / INVALID 0  （共 13 处）
