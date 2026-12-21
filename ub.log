@@ -1,0 +1,26 @@
+[PASS] [AC1] V01 sop-lint 0 error rc=0 lint=LINT 0 error / 0 warn
+[PASS] [AC1] V02 发布成功 PUBLISH OK {"version": "1.0.0", "warns": 0}
+[PASS] [AC1] V03 模板零 error（引擎自算） errors=0
+[PASS] [AC1] V04 lint 正反向用例 lint pytest 19 passed 0 failed
+[PASS] [范围] V10 实例生成且步骤数正确 bind=event steps=7
+[PASS] [范围] V11 第一步派给绑定对象责任人 assignee='虚拟运营专员甲'
+[PASS] [范围] V12 责任人来自事件而非常量 换人后 assignee='虚拟责任人乙'
+[PASS] [范围] V13 缺责任人抛错 ValueError=True
+[PASS] [范围] V14 正本声明的触发与绑定 event=event.created bind=event steps=7
+[PASS] [AC2] V20 引擎重算 == 手写字面量表 steps=7 不一致=0 
+[PASS] [AC2] V21 CSV 期望值 == 手写字面量表 csv 行数=7 不一致=0
+[PASS] [AC2] V22 两个源之间互相一致（CSV 与引擎） 两侧相同=True
+[PASS] [AC2] V23 时间基准参与推算（基准挪 1 天后截止必须变化） 触发基准步骤=1 未变化=0 
+[PASS] [AC4] V30 取消后实例状态 cancelled cancelled
+[PASS] [AC4] V31 未完成待办全部 cancelled（done/skipped 不改写） 待办状态=['cancelled', 'cancelled', 'cancelled', 'cancelled', 'cancelled', 'cancelled', 'cancelled'] 剩余pending=0
+[PASS] [AC4] V32 已完成步骤保持 done（不篡改历史） done
+[PASS] [AC4] V33 cancel_on 与工单一致 cancel_on=event.cancelled
+[PASS] [AC1] V40 全量 pytest 46 passed / 0 failed
+[PASS] [AC1] V50 PII 扫描 0 命中 hits=0
+[PASS] [AC3] P01 报名恰好 50% 时第④步 skipped 50/100 -> status=skipped in_skipped=True
+[PASS] [AC3] P02 跳过原因逐字等于模板声明 原因='报名人数已达到目标人数的 50%，无需加推，条件步骤自动跳过'
+[PASS] [AC3] P03 反证：51% 也跳过（上界） 51/100 -> skipped
+[PASS] [AC3] P04 反证：49% 仍 pending（差一） 49/100 -> pending
+[PASS] [AC3] P05 反证：0% 仍 pending（下界） 0/100 -> pending
+[PASS] [AC3] P06 已跳过的步骤不能再被完成 step_not_pending=True
+SUMMARY 25/25 PASS
